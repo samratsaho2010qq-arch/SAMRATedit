@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080611">
+  <meta name="description" content="ZRX SAMRAT Edit Zone — creative editing studio">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>ZRX SAMRAT Edit Zone</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/icon-192.png" alt="SAMRATedit icon" class="brand-icon">
+        <div><strong>ZRX <span>SAMRAT</span></strong><small>Edit Zone</small></div>
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+        <button class="icon-btn" id="installBtn" hidden>＋</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">WELCOME TO</p>
+          <h1>SAMRAT<span>edit</span></h1>
+          <p>Edit smart. Create more.</p>
+          <div class="hero-pills"><span>PHOTO</span><span>VIDEO</span><span>DESIGN</span></div>
+        </div>
+        <div class="hero-mark">S</div>
+      </section>
+
+      <section class="section-heading">
+        <div><p class="eyebrow">YOUR CREATIVE WORKSPACE</p><h2>Explore Studios</h2></div>
+        <span class="live-dot">● READY</span>
+      </section>
+      <div class="search-wrap" id="searchWrap" hidden>
+        <input id="searchInput" type="search" placeholder="Search tools..." aria-label="Search tools">
+      </div>
+      <section class="tool-grid" id="toolGrid" aria-label="Editing tools"></section>
+
+      <section class="section-heading lower-heading">
+        <div><p class="eyebrow">YOUR SPACE</p><h2>Quick Access</h2></div>
+      </section>
+      <div class="quick-grid">
+        <button class="quick-card" data-page="notes"><span>✎</span><b>My Notes</b><small>Write and save ideas</small></button>
+        <button class="quick-card" data-page="projects"><span>▣</span><b>My Projects</b><small>Continue your work</small></button>
+        <button class="quick-card" data-page="backup"><span>↥</span><b>Backup</b><small>Protect your projects</small></button>
+      </div>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-page="home"><span>⌂</span>Home</button>
+      <button class="nav-item" data-page="favorites"><span>☆</span>Favorites</button>
+      <button class="nav-item" data-page="recent"><span>◷</span>Recent</button>
+      <button class="nav-item" data-page="about"><span>ⓘ</span>About</button>
+      <button class="nav-item" data-page="contact"><span>✉</span>Contact</button>
+    </nav>
+  </div>
+  <dialog id="infoDialog" class="dialog">
+    <form method="dialog"><button class="close-btn" aria-label="Close">×</button></form>
+    <p class="eyebrow">SAMRATedit</p><h2 id="dialogTitle">Coming soon</h2>
+    <p id="dialogText">This studio will be added in a future development step.</p>
+    <button class="primary-btn" id="dialogOk">Got it</button>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
